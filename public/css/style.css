@@ -1,0 +1,253 @@
+body{
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container{
+    flex: 1;
+}
+ .navbar{
+    height: 5rem;
+    background-color: white;
+ }
+ .fa-compass{
+    color: #fe424d;
+    font-size: 2rem;
+ }
+ .navbar-brand{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.navbar-brand p{
+    font-size: 1.3rem;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: #fe424d ;
+    font-weight: 600;
+    padding-top: 1rem;
+    padding-right: 1rem;
+}
+ .nav-link{
+    color: #222222 !important;
+ }
+/* FOOTER */
+.f-info {
+    display: flex;
+    height: 8rem;
+    background-color: #ebedeb;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+    text-align: center;
+    vertical-align: middle; 
+}
+
+.f-info-links a {
+    text-decoration: none;
+    color: #222222;
+}
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+.f-info-socials,
+.f-info-links,
+.f-info-brand {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.f-info-socials i {
+   margin-right: 1rem;
+} 
+/* CARDS  */
+.listing-card {
+    border: none !important;
+    margin-bottom: 2rem;
+}
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+.card-body{
+    padding: 0 !important;
+}
+.card-text p{
+    font-weight: 400 !important;
+}
+.listing-link{
+    text-decoration: none !important;
+}
+/* CARD EFFECT  */
+.card-img-overlay{
+    opacity: 0;
+}
+.card:hover .card-img-overlay{
+    opacity: 0.2;
+    background-color: white;
+}
+/* NEW LISTING STYLE  */
+.add-btn{
+    background-color: #fe424d !important;
+    border: none !important;
+}
+/* EDIT EXISTING LISTING STYLE  */
+.edit-btn{
+    background-color: #fe424d !important;
+    border: none !important;
+}
+/* SHOW PAGE  */
+.show-img{
+    height: 20rem !important;
+    width: 80% !important;
+}
+.btns{
+    display: flex;
+    gap: 1rem;
+}
+
+/* MAP */
+#map {
+    height: 400px;
+    width: 80vh;
+}
+        /* Tax Toggle  */
+        #filters{
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .filter{
+            text-align: center;
+            margin-right: 2rem;
+            margin-top: 1rem;
+            opacity: 0.7;
+        }
+        .filter:hover{
+            opacity:1 ;
+            cursor: pointer;
+        }
+        .filter P {
+            font-size: 0.9rem;
+        }
+
+        .tax-toggle {
+        display: flex;
+        align-items: center;
+        padding: 0.75rem 1.2rem;
+        margin-left: 2rem;
+        border-radius: 2rem;
+        background: #fff;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+        transition: box-shadow 0.2s ease, transform 0.2s ease;
+        cursor: pointer;
+        }
+
+        .tax-toggle:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+            
+        }
+
+        /* Fix Bootstrap switch alignment inside custom box */
+        .tax-toggle .form-switch {
+            margin: 0;
+            padding-left: 0;
+        }
+
+        .tax-toggle label {
+            margin-left: 0.6rem;
+            font-size: 0.95rem;
+        }
+
+/* Search button */
+   .search-btn{
+    background-color: #fe424d;
+    color: #fff;
+    border-radius: 100%;
+    padding: 0 1rem 0 1rem;
+  }
+  .search-btn:hover{
+    background-color: #fe424d;
+    color: #fff;
+    cursor: pointer;
+  }
+  .search-btn i{
+    display: inline;
+}
+.search-inp{
+  border-radius: 25px;
+  width :20rem;
+  padding: 0.8rem;
+}
+/* FILTER WRAPPER */
+.filter-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+/* SCROLL CONTAINER */
+.filter-scroll {
+    display: flex;
+    overflow-x: auto;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+    padding: 0.5rem 0;
+    width: 100%;
+}
+
+.filter-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* SCROLL BUTTONS */
+.scroll-btn {
+    position: absolute;
+    z-index: 10;
+    background: white;
+    border: none;
+    padding: 0.6rem 0.9rem;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    cursor: pointer;
+    display: none;
+}
+
+.scroll-btn.left { left: -10px; }
+.scroll-btn.right { right: -10px; }
+
+.scroll-btn i {
+    font-size: 1rem;
+}
+
+/* CATEGORY FILTER BOX */
+.filter {
+    text-align: center;
+    margin-right: 2rem;
+    opacity: 0.7;
+}
+
+.filter:hover {
+    opacity: 1;
+}
+
+.active-filter {
+    opacity: 1;
+    border-bottom: 2px solid #fe424d;
+    padding-bottom: 4px;
+}
+
+/* Mobile Collapse Handling */
+@media (max-width: 600px) {
+    .scroll-btn {
+        display: none !important;
+    }
+}
+/*ADDITION --> Remove default blue from filter links */
+.filter-scroll a {
+    text-decoration: none;
+    color: inherit;
+}

@@ -1,0 +1,77 @@
+<% layout('layouts/boilerplate') -%>
+<div class="row mt-3" >
+    <div class="col-7 offset-2">
+    <br><br>
+    <h3>Create a New Listing</h3>
+    <form 
+    method="POST"
+    action="/listings"
+    novalidate class="needs-validation" 
+    enctype="multipart/form-data">
+
+    <div class="mb-3">
+        <label class="form-label">Title</label>
+        <input name="listing[title]" type="text" placeholder="Add a catchy title" class="form-control" required>
+        <div class="valid-feedback">Looks good!</div>
+        <div class="invalid-feedback">Title required !</div>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Description</label>
+        <textarea name="listing[description]" placeholder="Enter description" class="form-control" required></textarea>
+        <div class="valid-feedback">Looks good!</div>
+        <div class="invalid-feedback">Please provide some description about your listing !</div>
+    </div>
+
+    <div class="mb-3">
+        <label for="image" class="form-label">Upload listing Image</label>
+        <input name="listing[image]"
+        type="file" 
+        class="form-control" required />
+    </div>
+    
+    <div class="mb-3">
+    <label class="form-label">Category</label>
+    <select class="form-select"  name="listing[category]" aria-label="Default select example">
+
+        <option value="" selected> Select Category</option>
+        <option value="Trending">🔥 Trending</option>
+        <option value="Rooms">🛏️ Rooms</option>
+        <option value="Iconic Cities">🏙️ Iconic Cities</option>
+        <option value="Mountains">⛰️ Mountains</option>
+        <option value="Castles">🏰 Castles</option>
+        <option value="Amazing Pools">🏊 Amazing Pools</option>
+        <option value="Camping">⛺ Camping</option>
+        <option value="Farms">🐄 Farms</option>
+        <option value="Arctic">❄️ Arctic</option>
+        <option value="Domes">🧊 Domes</option>
+        <option value="Boats">🚢 Boats</option>
+
+    </select>
+</div>
+
+    <div class="row">
+        <div class="mb-3 col-md-4">
+            <label class="form-label">Price</label>
+            <input name="listing[price]" type="number" min="0" placeholder="1200" class="form-control" required>
+        <div class="invalid-feedback">Price cannot be null !</div>
+        </div>
+
+        <div class="mb-3 col-md-8">
+            <label class="form-label">Country</label>
+            <input name="listing[country]" type="text" placeholder="India" class="form-control" required>
+        <div class="invalid-feedback">Please enter a country name</div>
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Location</label>
+        <input name="listing[location]" type="text" placeholder="Mumbai" class="form-control" required>
+        <div class="invalid-feedback">Please enter a location</div>
+    </div>
+    <br>
+    <button class="btn btn-dark add-btn" type="submit">Add</button>
+</form>
+
+    </div>
+</div>
