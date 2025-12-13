@@ -77,6 +77,14 @@ app.use((req,res,next)=>{
 //ROUTES 
 app.use("/listings" , listingRouter);
 app.use("/listings/:id/reviews" , reviewRouter);
+
+
+//Home route
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+});
+
+// User routes (login, signup, logout)
 app.use("/" , userRouter);
 
 //Error handling middleware
