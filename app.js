@@ -78,13 +78,13 @@ app.use((req,res,next)=>{
 app.use("/listings" , listingRouter);
 app.use("/listings/:id/reviews" , reviewRouter);
 
-// User routes (login, signup, logout)
-app.use("/" , userRouter);
-
 //Home route
 app.get("/", (req, res) => {
     res.redirect("/listings");
 });
+// User routes (login, signup, logout)
+app.use("/" , userRouter);
+
 
 //Error handling middleware
 app.use((req, res, next) => {
