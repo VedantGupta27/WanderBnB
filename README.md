@@ -1,8 +1,19 @@
 # 🗺️ WanderBnB: Seamless Global Accommodation Booking
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20WanderBnB-brightgreen)](https://wanderbnb-ntr9.onrender.com/listings)
-[![License](https://img.shields.io/badge/License-MIT-blue)](/LICENSE)
-[![Status](https://img.shields.io/badge/Status-Deployed-success)](https://wanderbnb-ntr9.onrender.com/listings)
+[![Visit WanderBnB Live Demo](https://img.shields.io/badge/VISIT%20WANDERBNB%20LIVE-DEMO-B0401A?style=for-the-badge)](https://wanderbnb-ntr9.onrender.com/listings)
+
+---
+
+## 🛠️ Technology Stack
+
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![EJS](https://img.shields.io/badge/EJS-Node.js-3C3C3C?style=flat-square&logo=nodedotjs&logoColor=white)](https://ejs.co/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)](https://expressjs.com/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=Cloudinary&logoColor=white)](https://cloudinary.com/)
 
 ---
 
