@@ -1,7 +1,7 @@
 # 🗺️ WanderBnB: Seamless Global Accommodation Booking
-
-[![Visit WanderBnB Live Demo](https://img.shields.io/badge/VISIT%20WANDERBNB%20LIVE-DEMO-B0401A?style=for-the-badge)](https://wanderbnb-ntr9.onrender.com/listings)
-
+<a href="https://wanderbnb-ntr9.onrender.com/listings" target="_blank">
+  **🔗 VISIT WANDERBNB LIVE APPLICATION 🔗**
+</a>
 ---
 
 ## 🛠️ Technology Stack
