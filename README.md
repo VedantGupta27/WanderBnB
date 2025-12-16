@@ -137,7 +137,3 @@ This project was built and is maintained by:
 * **Vedant Gupta** - [GitHub Profile](https://github.com/VedantGupta27)
 
 ---
-
-## 📄 License
-
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file (if available) for details.
