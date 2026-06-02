@@ -81,27 +81,26 @@ To run WanderBnB locally for development or testing, follow these steps:
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME.git)
-    cd YOUR_REPO_NAME
+    git clone https://github.com/VedantGupta27/WanderBnB.git
+    cd WanderBnB
     ```
-
 2.  **Install Dependencies:**
     ```bash
     npm install 
     ```
 
 3.  **Set up Environment Variables:**
-    Create a file named `.env` in the root of your project directory and add your secret keys and database URI.
 
-    ```
-    # Example .env content - **UPDATE THESE VALUES**
-    DB_URL=mongodb+srv://<USERNAME>:<PASSWORD>@cluster0.abcde.mongodb.net/wanderbnb
-    CLOUDINARY_CLOUD_NAME=your_cloud_name
-    CLOUDINARY_API_KEY=your_api_key
-    CLOUDINARY_API_SECRET=your_api_secret
-    JWT_SECRET=supersecuresecretkey
-    MAP_TOKEN=your_mapbox_access_token
-    ```
+   Create a file named `.env` in the root directory of the project and add the following variables:
+
+   ```env
+   DB_URL=your_mongodb_connection_string
+   CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
+   CLOUDINARY_API_KEY=your_cloudinary_api_key
+   CLOUDINARY_API_SECRET=your_cloudinary_api_secret
+   MAPBOX_TOKEN=your_mapbox_token
+   SESSION_SECRET=your_session_secret
+   ```
 
 4.  **Start the application:**
     ```bash
